@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es" data-title-en="Reliquiae — Joaquín Perez">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nombre del proyecto — [Tu Nombre]</title>
+<title>Reliquiae — Joaquín Perez</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=19">
+<link rel="stylesheet" href="../css/style.css?v=20">
+<script src="../js/lang.js?v=1"></script>
 </head>
 <body>
 
@@ -15,11 +16,12 @@
   <div class="wrap">
     <p class="site-title"><a href="../index.html">Joaquín Perez</a></p>
     <nav class="site-nav">
-      <a href="../index.html">Inicio</a>
-      <a href="../proyectos.html" aria-current="page">Proyectos</a>
-      <a href="../encargos.html">Encargos</a>
+      <a href="../index.html" data-en="Home">Inicio</a>
+      <a href="../proyectos.html" aria-current="page" data-en="Projects">Proyectos</a>
+      <a href="../encargos.html" data-en="Commissions">Encargos</a>
       <a href="../bio.html">Bio</a>
-      <a href="../contacto.html">Contacto</a>
+      <a href="../contacto.html" data-en="Contact">Contacto</a>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </div>
 </header>
@@ -29,15 +31,23 @@
     <div class="wrap">
       <p class="project-meta">
         <span>2024</span>
-        <span>Video, cartografía</span>
+        <span data-en="Video, cartography">Video, cartografía</span>
         <span>Buenos Aires, Argentina</span>
       </p>
       <h1>Reliquiae</h1>
-    <p class="project-statement">
+
+    <p class="project-statement" lang="es">
     Reliquiae es una serie de videopoemas que explora la peregrinación en el contexto de los paisajes digitales. Construida a partir de imágenes extraídas mediante un algoritmo propio que opera sobre rutas de Google Street View, la obra combina imagen en movimiento y texto para reflexionar sobre el caminar como una forma de búsqueda espiritual dentro de territorios ya cartografiados.
     </p>
-    <p class="project-statement">
+    <p class="project-statement" lang="es">
     Tomando como punto de partida el viaje atribuido a Santa Elena, el proyecto reconsidera la idea de peregrinación en condiciones donde el territorio se alcanza a través de imágenes y no de la experiencia directa. En este contexto, la obra se pregunta qué significa buscar, creer y encontrar cuando el paisaje está mediado y los caminos que seguimos ya no son del todo nuestros.
+    </p>
+
+    <p class="project-statement" lang="en">
+    Reliquiae is a series of video poems that explores pilgrimage in the context of digital landscapes. Built from images extracted by a custom algorithm that runs along Google Street View routes, the work combines moving image and text to reflect on walking as a form of spiritual search within territories that have already been mapped.
+    </p>
+    <p class="project-statement" lang="en">
+    Taking as its starting point the journey attributed to Saint Helena, the project reconsiders the idea of pilgrimage under conditions in which territory is reached through images rather than direct experience. In this context, the work asks what it means to search, to believe and to find when the landscape is mediated and the paths we follow are no longer entirely our own.
     </p>
     </div>
   </section>
@@ -50,21 +60,21 @@
   <div class="plate-frame">
     <img src="../images/reliquiae/01.jpg" alt="Captura de Reliquiae">
   </div>
-  <figcaption class="plate-caption">Reliquiae, fotograma, 2024.</figcaption>
+  <figcaption class="plate-caption" data-en="Reliquiae, film still, 2024.">Reliquiae, fotograma, 2024.</figcaption>
 </figure>
 
 <figure class="carousel-slide">
   <div class="plate-frame">
     <img src="../images/reliquiae/02.jpg" alt="Captura de Reliquiae">
   </div>
-  <figcaption class="plate-caption">Reliquiae, fotograma, 2024.</figcaption>
+  <figcaption class="plate-caption" data-en="Reliquiae, film still, 2024.">Reliquiae, fotograma, 2024.</figcaption>
 </figure>
 
 <figure class="carousel-slide">
   <div class="plate-frame">
     <img src="../images/reliquiae/03.jpg" alt="Captura de Reliquiae">
   </div>
-  <figcaption class="plate-caption">Reliquiae, fotograma, 2024.</figcaption>
+  <figcaption class="plate-caption" data-en="Reliquiae, film still, 2024.">Reliquiae, fotograma, 2024.</figcaption>
 </figure>
 
 <figure class="carousel-slide">
@@ -74,7 +84,7 @@
             allow="fullscreen; picture-in-picture" allowfullscreen
             title="Reliquiae, videopoema"></iframe>
   </div>
-  <figcaption class="plate-caption">Reliquiae, videopoema, 2024.</figcaption>
+  <figcaption class="plate-caption" data-en="Reliquiae, video poem, 2024.">Reliquiae, videopoema, 2024.</figcaption>
 </figure>
       </div>
 
@@ -85,7 +95,7 @@
       <p class="carousel-count"></p>
     </div>
 
-    <a class="back-link" href="../proyectos.html">← Volver a proyectos</a>
+    <a class="back-link" href="../proyectos.html" data-en="← Back to projects">← Volver a proyectos</a>
   </section>
 </main>
 
@@ -99,7 +109,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>© <span id="year"></span> Joaquín Perez</span>
-    <span><a href="../contacto.html">Contacto</a></span>
+    <span><a href="../contacto.html" data-en="Contact">Contacto</a></span>
   </div>
 </footer>
 

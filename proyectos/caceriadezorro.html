@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es" data-title-en="La Cacería de Zorro — Joaquín Perez">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nombre del proyecto — [Tu Nombre]</title>
+<title>La Cacería de Zorro — Joaquín Perez</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=19">
+<link rel="stylesheet" href="../css/style.css?v=20">
+<script src="../js/lang.js?v=1"></script>
 </head>
 <body>
 
@@ -15,11 +16,12 @@
   <div class="wrap">
     <p class="site-title"><a href="../index.html">Joaquín Perez</a></p>
     <nav class="site-nav">
-      <a href="../index.html">Inicio</a>
-      <a href="../proyectos.html" aria-current="page">Proyectos</a>
-      <a href="../encargos.html">Encargos</a>
+      <a href="../index.html" data-en="Home">Inicio</a>
+      <a href="../proyectos.html" aria-current="page" data-en="Projects">Proyectos</a>
+      <a href="../encargos.html" data-en="Commissions">Encargos</a>
       <a href="../bio.html">Bio</a>
-      <a href="../contacto.html">Contacto</a>
+      <a href="../contacto.html" data-en="Contact">Contacto</a>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </div>
 </header>
@@ -29,18 +31,29 @@
     <div class="wrap">
       <p class="project-meta">
         <span>2026</span>
-        <span>Fotografía analógica, cartografía, archivo y dibujo</span>
+        <span data-en="Analog photography, cartography, archive and drawing">Fotografía analógica, cartografía, archivo y dibujo</span>
         <span>Buenos Aires, Argentina</span>
       </p>
       <h1>La Cacería de Zorro</h1>
-      <p class="project-statement">
+
+      <p class="project-statement" lang="es">
         Un mapa no sólo es una representación de un espacio, de una geografía o de una zona de una ciudad, sino también de las fantasías que se proyectan sobre ellos. La fantasía de quien lo diseña y de quien lo dibuja. La de quien sin conocer la ciudad imagina un viaje o la de alguien que, cansado de caminar, pasa los dedos por el papel, rememorando un recorrido.
       </p>
-      <p class="project-statement">
+      <p class="project-statement" lang="es">
         En el proceso de recorrer y fotografiar el Parque Tres de Febrero encontré un plano en el Archivo Carlos Thays. En él se presenta al parque como se proyectaba a principios del siglo pasado. Sobre él, un trazo a mano marcó un itinerario y escribió un nombre: Recorrido de la Cacería de Zorro.
       </p>
-      <p class="project-statement">
+      <p class="project-statement" lang="es">
         Esto abre una serie de preguntas. ¿Quién lo trazó? ¿Había zorros en Buenos Aires y de ser así de dónde los traían? ¿La cacería fue real o imaginada? ¿Persisten otras? Lo cierto es que el nombre en el mapa crea un paisaje: la fantasía del cazador cuando observa al animal, cuando deja que lo guíe entre la vegetación con su pelaje brillando en la media luz. La fantasía de quien ve en un parque estas cacerías.
+      </p>
+
+      <p class="project-statement" lang="en">
+        A map is not only a representation of a space, a geography or an area of a city, but also of the fantasies projected onto them. The fantasy of whoever plans it and whoever draws it. That of whoever, without knowing the city, imagines a journey, or of whoever, tired of walking, runs their fingers over the paper, recalling a route.
+      </p>
+      <p class="project-statement" lang="en">
+        While walking and photographing Parque Tres de Febrero, I found a plan in the Carlos Thays Archive. It shows the park as it was envisioned at the beginning of the last century. On it, a hand-drawn line marked an itinerary and wrote a name: <em>Recorrido de la Cacería de Zorro</em>, the route of the fox hunt.
+      </p>
+      <p class="project-statement" lang="en">
+        This opens a series of questions. Who drew it? Were there foxes in Buenos Aires, and if so, where were they brought from? Was the hunt real or imagined? Do other hunts persist? What is certain is that the name on the map creates a landscape: the fantasy of the hunter watching the animal, letting it lead him through the vegetation, its fur shining in the half-light. The fantasy of whoever sees these hunts in a park.
       </p>
     </div>
   </section>
@@ -53,54 +66,166 @@
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/01.jpg" alt="Vista del sendero del parque, ciervos de bronce al fondo">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía analógica, 2026.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, analog photograph, 2026.">Sin título, fotografía analógica, 2026.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/02.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía analógica, 2026.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, analog photograph, 2026.">Sin título, fotografía analógica, 2026.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/03.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Lapiz sobre papel de calcar, 2026.</figcaption>
+        <figcaption class="plate-caption" data-en="Pencil on tracing paper, 2026.">Lápiz sobre papel de calcar, 2026.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/04.jpeg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Página del fotolibro La Cacería de Zorro, 2026.</figcaption>
+        <figcaption class="plate-caption" data-en="Page from the photobook &lt;em&gt;La Cacería de Zorro&lt;/em&gt;, 2026.">Página del fotolibro <em>La Cacería de Zorro</em>, 2026.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/05.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía analógica, 2026.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, analog photograph, 2026.">Sin título, fotografía analógica, 2026.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/06.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Mapa de la Cacería de Zorro, Obra Pública CBA Thays. 
-Archivo Thays/Archivo Histórico de la Ciudad de Buenos Aires. (recorte sobre el original, sin intervención).</figcaption>
+        <figcaption class="plate-caption" data-en="Map of the Fox Hunt, Obra Pública CBA Thays. Archivo Thays / Archivo Histórico de la Ciudad de Buenos Aires (detail of the original, unaltered).">Mapa de la Cacería de Zorro, Obra Pública CBA Thays. Archivo Thays/Archivo Histórico de la Ciudad de Buenos Aires. (recorte sobre el original, sin intervención).</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/lacaceriadezorro/07.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Mapa de la Cacería de Zorro, reverso.</figcaption>
+        <figcaption class="plate-caption" lang="es">Mapa de la Cacería de Zorro, reverso.</figcaption>
+        <figcaption class="plate-caption" lang="en">
+          Map of the Fox Hunt, reverse: text by Joaquín Perez.
+          <details class="caption-text">
+            <summary>Read the text in English</summary>
+            <p><em>I.</em><br>
+            Someone gave the order to make a park<br>
+            and someone decided to carry it out. Together<br>
+            they devised what was built and also<br>
+            what was later demolished.<br>
+            Someone drew the plans of that space.<br>
+            Not only thinking of its flora<br>
+            or of the water that would fill the lakes,<br>
+            but also of the ways to walk through them.<br>
+            To those routes —or at least to this one—<br>
+            they gave a name. They created a landscape.</p>
+
+            <p><em>II.</em><br>
+            <em>“Landscape” only arises in a process<br>
+            in which the life that pulses<br>
+            within our contemplation and feeling<br>
+            breaks away from the unity of nature*.</em><br>
+            What I understand<br>
+            is that to create a landscape<br>
+            is to take a part from a natural whole<br>
+            and give it autonomy in our gaze.<br>
+            So,<br>
+            what does a park mean?<br>
+            When we walk through it, is what we see simply<br>
+            what someone else imagined?<br>
+            Or is there a landscape of our own?</p>
+
+            <p><em>III.</em><br>
+            This is a game of imaginings,<br>
+            what is presented to us are trees and water,<br>
+            real vegetation and fauna,<br>
+            impossible monuments and animals.<br>
+            If we accept that someone decided to place<br>
+            a ring of Byzantine columns<br>
+            in the zoo’s lake,<br>
+            we can think that the landscape<br>
+            is a framing by whoever projects<br>
+            how a city should be,<br>
+            or how it is now. But<br>
+            did they also think of the other city? Did they think<br>
+            of its conquest?<br>
+            and of its lament?</p>
+
+            <p><em>IV.</em><br>
+            If the monuments that are placed<br>
+            transform the landscape <em>with the presence<br>
+            of a particular god<br>
+            or story or myth**</em>,<br>
+            does that transformation give the place a history,<br>
+            or does it only let us play at imagining<br>
+            that one could exist?<br>
+            A framing of our own creates a landscape<br>
+            where not only nature lives, real or<br>
+            artificial, but also<br>
+            the words that can be threaded<br>
+            between the objects.</p>
+
+            <p><em>V.</em><br>
+            In the end we are speaking of fantasies.<br>
+            The fantasy of those who devised the park,<br>
+            of those who walk through it<br>
+            and of those who see its representations.<br>
+            If we follow the name on the map<br>
+            we can say we are on a hunt,<br>
+            but if we walk along tracks<br>
+            left in plain sight,<br>
+            do we find a fox in the end after all?<br>
+            The landscape may be incomplete<br>
+            because no hunt is possible.<br>
+            Or instead, even as an imagining,<br>
+            the hunt can complete it.</p>
+
+            <p><em>VI.</em><br>
+            Moreover:<br>
+            hunts on paths that open and close.<br>
+            Searches for exotic animals<br>
+            in plazas named after other countries.<br>
+            Hunts as doors to other worlds, or<br>
+            walks in the park as pilgrimages.<br>
+            The coalescence of language and landscape,<br>
+            the joining of a real vision<br>
+            and an imagined one<br>
+            when we set out on a long journey,<br>
+            when we look at<br>
+            the embankments of the city,<br>
+            or <em>we may imagine such places<br>
+            to ourselves***.</em></p>
+
+            <p><em>VII.</em><br>
+            Even if the landscape offers us this world,<br>
+            it denies it to us at the same time.<br>
+            To us, the walkers and<br>
+            the onlookers,<br>
+            as to those who designed it,<br>
+            and to those who made its objects<br>
+            or decided where to place them.<br>
+            Even so,<br>
+            we can allow some time for the hunt.</p>
+
+            <p>Text by Joaquín Perez, with quotations from<br>
+            * Georg Simmel, <em>Philosophy of Landscape</em>, and<br>
+            ** Jas Elsner, <em>Art and the Roman Viewer</em>, and<br>
+            *** Quintilian, <em>Institutio Oratoria</em> 11.2.21, quoted by Elsner.</p>
+          </details>
+        </figcaption>
         </figure>
 
-
-
+        <figure class="carousel-slide">
+          <div class="plate-frame">
+            <img src="../images/lacaceriadezorro/08.jpg" alt="dorso de mapa">
+        </div>
+        <figcaption class="plate-caption" data-en="Untitled, analog photograph, 2024.">Sin título, fotografía analógica, 2024.</figcaption>
+        </figure>
       </div>
 
       <button class="carousel-btn prev" data-carousel-prev aria-label="Imagen anterior">‹</button>
@@ -110,7 +235,7 @@ Archivo Thays/Archivo Histórico de la Ciudad de Buenos Aires. (recorte sobre el
       <p class="carousel-count"></p>
     </div>
 
-    <a class="back-link" href="../proyectos.html">← Volver a proyectos</a>
+    <a class="back-link" href="../proyectos.html" data-en="← Back to projects">← Volver a proyectos</a>
   </section>
 </main>
 
@@ -124,7 +249,7 @@ Archivo Thays/Archivo Histórico de la Ciudad de Buenos Aires. (recorte sobre el
 <footer class="site-footer">
   <div class="wrap">
     <span>© <span id="year"></span> Joaquín Perez</span>
-    <span><a href="../contacto.html">Contacto</a></span>
+    <span><a href="../contacto.html" data-en="Contact">Contacto</a></span>
   </div>
 </footer>
 

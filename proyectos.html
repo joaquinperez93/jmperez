@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es" data-title-en="Projects — Joaquín Perez">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
+<script src="js/lang.js?v=1"></script>
 </head>
 <body>
 
@@ -15,11 +16,12 @@
   <div class="wrap">
     <p class="site-title"><a href="index.html">Joaquín Perez</a></p>
     <nav class="site-nav">
-      <a href="index.html">Inicio</a>
-      <a href="proyectos.html" aria-current="page">Proyectos</a>
-      <a href="encargos.html">Encargos</a>
+      <a href="index.html" data-en="Home">Inicio</a>
+      <a href="proyectos.html" aria-current="page" data-en="Projects">Proyectos</a>
+      <a href="encargos.html" data-en="Commissions">Encargos</a>
       <a href="bio.html">Bio</a>
-      <a href="contacto.html">Contacto</a>
+      <a href="contacto.html" data-en="Contact">Contacto</a>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </div>
 </header>
@@ -28,7 +30,7 @@
   <section class="catalogue" style="padding-top: clamp(2.5rem, 7vw, 5rem);">
     <div class="wrap">
       <div class="catalogue-heading">
-        <h2>Todos los proyectos</h2>
+        <h2 data-en="All projects">Todos los proyectos</h2>
         <span class="count" id="item-count"></span>
       </div>
 
@@ -38,7 +40,7 @@
         a cada <li class="catalogue-item"> y usá los botones de abajo
         para mostrar/ocultar. Si no lo necesitás, borrá el bloque
         de botones y el script del filtro en js/main.js.
-      
+
       <div id="filters" style="margin: 1.25rem 0 0.5rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
         <button class="filter-btn" data-filter="all">Todo</button>
         <button class="filter-btn" data-filter="fotografia">Fotografía</button>
@@ -52,7 +54,7 @@
           <a href="proyectos/caceriadezorro.html">
             <span class="num">01</span>
             <span class="name">La Cacería de Zorro</span>
-            <span class="medium">Fotografía analógica, cartografía, archivo y dibujo</span>
+            <span class="medium" data-en="Analog photography, cartography, archive and drawing">Fotografía analógica, cartografía, archivo y dibujo</span>
             <span class="year">2026</span>
           </a>
         </li>
@@ -61,7 +63,7 @@
           <a href="proyectos/reliquiae.html">
             <span class="num">02</span>
             <span class="name">Reliquiae</span>
-            <span class="medium">Video, cartografía</span>
+            <span class="medium" data-en="Video, cartography">Video, cartografía</span>
             <span class="year">2024</span>
           </a>
         </li>
@@ -70,7 +72,7 @@
           <a href="proyectos/umbral.html">
             <span class="num">03</span>
             <span class="name">Umbral</span>
-            <span class="medium">Fotografía digital</span>
+            <span class="medium" data-en="Digital photography">Fotografía digital</span>
             <span class="year">2023</span>
           </a>
         </li>
@@ -93,7 +95,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>© <span id="year"></span> Joaquín Perez</span>
-    <span><a href="contacto.html">Contacto</a></span>
+    <span><a href="contacto.html" data-en="Contact">Contacto</a></span>
   </div>
 </footer>
 

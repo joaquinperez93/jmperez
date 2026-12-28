@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es" data-title-en="Umbral — Joaquín Perez">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nombre del proyecto — [Tu Nombre]</title>
+<title>Umbral — Joaquín Perez</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=19">
+<link rel="stylesheet" href="../css/style.css?v=20">
+<script src="../js/lang.js?v=1"></script>
 </head>
 <body>
 
@@ -15,11 +16,12 @@
   <div class="wrap">
     <p class="site-title"><a href="../index.html">Joaquín Perez</a></p>
     <nav class="site-nav">
-      <a href="../index.html">Inicio</a>
-      <a href="../proyectos.html" aria-current="page">Proyectos</a>
-      <a href="../encargos.html">Encargos</a>
+      <a href="../index.html" data-en="Home">Inicio</a>
+      <a href="../proyectos.html" aria-current="page" data-en="Projects">Proyectos</a>
+      <a href="../encargos.html" data-en="Commissions">Encargos</a>
       <a href="../bio.html">Bio</a>
-      <a href="../contacto.html">Contacto</a>
+      <a href="../contacto.html" data-en="Contact">Contacto</a>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </div>
 </header>
@@ -29,14 +31,19 @@
     <div class="wrap">
       <p class="project-meta">
         <span>2023</span>
-        <span>Fotografía digital</span>
+        <span data-en="Digital photography">Fotografía digital</span>
         <span>Buenos Aires, Argentina</span>
       </p>
       <h1>Umbral</h1>
-<p class="project-statement">
+<p class="project-statement" lang="es">
   Proyecto de fotografía digital que presenta el territorio natural como una imposibilidad: un refugio imaginado que esconde un secreto al que no se puede acceder. Lejos de ofrecer una visión transparente de la naturaleza, cada imagen permite vislumbrar el territorio y recuerda que siempre estamos en el umbral, del lado equivocado de la puerta. Mirar se vuelve así un ejercicio de deseo y de ausencia.
 </p>
-<p class="project-statement"><em>«Ahora nos hallamos fuera del mundo, en el lado equivocado de la puerta.»</em> — C. S. Lewis</p>
+<p class="project-statement" lang="es"><em>«Ahora nos hallamos fuera del mundo, en el lado equivocado de la puerta.»</em> — C. S. Lewis</p>
+
+<p class="project-statement" lang="en">
+  A digital photography project that presents natural territory as an impossibility: an imagined refuge that hides a secret that cannot be reached. Far from offering a transparent view of nature, each image allows a glimpse of the territory and reminds us that we are always on the threshold, on the wrong side of the door. Looking thus becomes an exercise in desire and absence.
+</p>
+<p class="project-statement" lang="en"><em>“At present we are on the outside of the world, the wrong side of the door.”</em> — C. S. Lewis</p>
     </div>
   </section>
 
@@ -48,52 +55,50 @@
           <div class="plate-frame">
             <img src="../images/umbral/1.jpg" alt="Vista del sendero del parque, ciervos de bronce al fondo">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/umbral/2.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/umbral/3.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/umbral/4.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/umbral/5.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/umbral/6.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
 
         <figure class="carousel-slide">
           <div class="plate-frame">
             <img src="../images/umbral/7.jpg" alt="dorso de mapa">
         </div>
-        <figcaption class="plate-caption">Sin título, fotografía digital, 2023.</figcaption>
+        <figcaption class="plate-caption" data-en="Untitled, digital photograph, 2023.">Sin título, fotografía digital, 2023.</figcaption>
         </figure>
-
-
 
       </div>
 
@@ -104,7 +109,7 @@
       <p class="carousel-count"></p>
     </div>
 
-    <a class="back-link" href="../proyectos.html">← Volver a proyectos</a>
+    <a class="back-link" href="../proyectos.html" data-en="← Back to projects">← Volver a proyectos</a>
   </section>
 </main>
 
@@ -118,7 +123,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>© <span id="year"></span> Joaquín Perez</span>
-    <span><a href="../contacto.html">Contacto</a></span>
+    <span><a href="../contacto.html" data-en="Contact">Contacto</a></span>
   </div>
 </footer>
 

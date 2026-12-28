@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es" data-title-en="Contact — Joaquín Perez">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contacto — [Tu Nombre]</title>
+<title>Contacto — Joaquín Perez</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
+<script src="js/lang.js?v=1"></script>
 </head>
 <body>
 
@@ -15,33 +16,37 @@
   <div class="wrap">
     <p class="site-title"><a href="index.html">Joaquín Perez</a></p>
     <nav class="site-nav">
-      <a href="index.html">Inicio</a>
-      <a href="proyectos.html">Proyectos</a>
-      <a href="encargos.html">Encargos</a>
+      <a href="index.html" data-en="Home">Inicio</a>
+      <a href="proyectos.html" data-en="Projects">Proyectos</a>
+      <a href="encargos.html" data-en="Commissions">Encargos</a>
       <a href="bio.html">Bio</a>
-      <a href="contacto.html" aria-current="page">Contacto</a>
+      <a href="contacto.html" aria-current="page" data-en="Contact">Contacto</a>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </div>
 </header>
 
 <main>
   <section class="wrap contact-layout">
-    <h1>Contacto</h1>
-    <p>
+    <h1 data-en="Contact">Contacto</h1>
+    <p lang="es">
     Para consultas sobre obra, exposiciones o encargos, escribime directamente o encontrame en estos espacios.
+    </p>
+    <p lang="en">
+    For enquiries about my work, exhibitions or commissions, write to me directly or find me here.
     </p>
 
     <ul class="contact-list">
-      <li><span>Email</span><a href="mailto:tu@email.com">joapepperez@gmail.com</a></li>
-      <li><span>Instagram</span><a href="https://instagram.com/tu_usuario" target="_blank" rel="noopener">@joaquin.pep</a></li>
-      <li><span>Ubicación</span><span>Buenos Aires, Argentina</span></li>
+      <li><span>Email</span><a href="mailto:joapepperez@gmail.com">joapepperez@gmail.com</a></li>
+      <li><span>Instagram</span><a href="https://instagram.com/joaquin.pep" target="_blank" rel="noopener">@joaquin.pep</a></li>
+      <li><span data-en="Location">Ubicación</span><span>Buenos Aires, Argentina</span></li>
     </ul>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>© <span id="year"></span> [Tu Nombre]</span>
+    <span>© <span id="year"></span> Joaquín Perez</span>
   </div>
 </footer>
 

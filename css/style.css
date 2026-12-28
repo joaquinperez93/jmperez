@@ -582,3 +582,29 @@ button:focus-visible {
 
 .bio-sin-foto { display: block; }
 .bio-sin-foto .bio-text { max-width: 100%; }
+
+/* Pegar al final de css/style.css */
+
+/* Muestra solo los bloques del idioma activo */
+html[data-lang="es"] [lang="en"],
+html[data-lang="en"] [lang="es"] { display: none !important; }
+
+/* Botón ES / EN en la navegación */
+.lang-toggle {
+  background: none;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  color: inherit;
+  font: inherit;
+  font-size: 0.8em;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  padding: 0.05em 0.45em;
+  cursor: pointer;
+}
+.lang-toggle:hover { opacity: 0.7; }
+
+/* Texto desplegable debajo del epígrafe (reverso del mapa, La Cacería de Zorro) */
+.caption-text { margin-top: 0.6em; text-align: left; }
+.caption-text summary { cursor: pointer; text-decoration: underline; text-underline-offset: 0.2em; }
+.caption-text p { margin: 1em 0 0; line-height: 1.5; }

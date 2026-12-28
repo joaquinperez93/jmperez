@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es" data-title-en="Bio — Joaquín Perez">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
+<script src="js/lang.js?v=1"></script>
 </head>
 <body>
 
@@ -15,11 +16,12 @@
   <div class="wrap">
     <p class="site-title"><a href="index.html">Joaquín Perez</a></p>
     <nav class="site-nav">
-      <a href="index.html">Inicio</a>
-      <a href="proyectos.html">Proyectos</a>
-      <a href="encargos.html">Encargos</a>
+      <a href="index.html" data-en="Home">Inicio</a>
+      <a href="proyectos.html" data-en="Projects">Proyectos</a>
+      <a href="encargos.html" data-en="Commissions">Encargos</a>
       <a href="bio.html" aria-current="page">Bio</a>
-      <a href="contacto.html">Contacto</a>
+      <a href="contacto.html" data-en="Contact">Contacto</a>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">EN</button>
     </nav>
   </div>
 </header>
@@ -28,26 +30,51 @@
   <section class="wrap bio-layout bio-sin-foto">
     <div class="bio-text">
   <h1>Joaquín Perez</h1>
-  <p>
+
+  <p lang="es">
     Licenciado en Economía por la Universidad
     Nacional de Rosario y cursa actualmente la Maestría en Economía Urbana en la
     Universidad Torcuato Di Tella.
   </p>
-  <p>
+  <p lang="en">
+    Holds a degree in Economics from Universidad Nacional de Rosario and is
+    currently completing a master's degree in Urban Economics at Universidad
+    Torcuato Di Tella.
+  </p>
+
+  <p lang="es">
     Se formó en fotografía y poesía en talleres con Nicolás Janowski (ArtexArte), Martín
-    Estol (Proyecto Imaginario), Robin Myers, Clara Muschietti, Estrella Herrera (Creadores de Imagenes), 
+    Estol (Proyecto Imaginario), Robin Myers, Clara Muschietti, Estrella Herrera (Creadores de Imágenes),
     Daniela Pafundi, entre otros.
   </p>
-  <p>
+  <p lang="en">
+    Trained in photography and poetry in workshops with Nicolás Janowski (ArtexArte),
+    Martín Estol (Proyecto Imaginario), Robin Myers, Clara Muschietti, Estrella Herrera
+    (Creadores de Imágenes) and Daniela Pafundi, among others.
+  </p>
+
+  <p lang="es">
     Fue finalista de la Beca Publicación del 18º Forum Fotogràfic Can Basté (Barcelona,
     2024) con su proyecto <em>La Cacería de Zorro</em>, y expuso colectivamente en el
     marco de ese festival, en Creadores de Imágenes (CABA, 2024) y en Obra en Tránsito (2026). Publicó poesía en
     Revista Overol.
   </p>
-  <p>
-    Actualmente vive en Buenos Aires y desarrolla su tesis de maestría en paralelo 
-    a su práctica fotográfica y de investigación visual en proyectos que exploran las 
+  <p lang="en">
+    Finalist for the Publication Grant of the 18th Forum Fotogràfic Can Basté
+    (Barcelona, 2024) with the project <em>La Cacería de Zorro</em>, and part of group
+    exhibitions within that festival, at Creadores de Imágenes (Buenos Aires, 2024)
+    and at Obra en Tránsito (2026). Poetry published in Revista Overol.
+  </p>
+
+  <p lang="es">
+    Actualmente vive en Buenos Aires y desarrolla su tesis de maestría en paralelo
+    a su práctica fotográfica y de investigación visual en proyectos que exploran las
     formas en que imágenes, mapas y relatos participan en la construcción del paisaje.
+  </p>
+  <p lang="en">
+    Lives in Buenos Aires, writing a master's thesis alongside a practice in
+    photography and visual research, in projects that explore how images,
+    maps and stories take part in the construction of landscape.
   </p>
 </div>
   </section>
@@ -56,7 +83,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>© <span id="year"></span> Joaquín Perez</span>
-    <span><a href="contacto.html">Contacto</a></span>
+    <span><a href="contacto.html" data-en="Contact">Contacto</a></span>
   </div>
 </footer>
 
